@@ -24,8 +24,8 @@ Because of the total group member size, one person was delegated to primarily wo
 
 **Day 1;** The group stared over with the code on server now slowly making an more robust and more easily accessible program in term of how it was structured. As the group had already decided what should be included in the server from the previous weeks, progress went slowly but stable.
 
-**Day 2;** The basic function of the server was created, two programs where able to connect to it, where as previous when one connected they could start the game solo. This was no longer possible as at least two where needed to start the game.
+**Day 2;** The basic function of the server was created, two programs were able to connect to it, were as previous when one connected they could start the game solo. This was no longer possible as at least two were needed to start the game.
 
 **Day 3-4;** Work continued on the server slowly creating the basic functionalists and metodes needed on it to make the game playable. The lifting method and how the game should end was still missing.
 
-**Day 7;**  The final function and methods needed to complete the game was created, afterwards the group looked over the server program cleaning up the code and fixing minors details ti improve it. After these where fixed it was decided the game was done.
+**Day 7;**  The final function and methods needed to complete the game was created, afterwards the group looked over the server program cleaning up the code and fixing minors details ti improve it. After these were fixed it was decided the game was done.
