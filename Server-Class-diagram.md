@@ -1,0 +1,1 @@
+![Class diagram of the Server class](https://imgur.com/a/JCHXhdE)
