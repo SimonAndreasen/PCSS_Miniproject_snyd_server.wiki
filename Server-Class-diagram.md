@@ -1,1 +1,1 @@
-![Class diagram of the Server class](https://imgur.com/a/JCHXhdE)
+![Class diagram of the Server class](<blockquote class="imgur-embed-pub" lang="en" data-id="a/JCHXhdE" data-context="false" ><a href="//imgur.com/a/JCHXhdE"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
