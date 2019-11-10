@@ -16,4 +16,16 @@ Because of the total group member size, one person was delegated to primarily wo
 
 **Day 2;** The group met up once more to try and solve the many problems between the two programs. Some progress was made as it was now possible to send and revive messages between the two of them. But the main part of the game was still inaccessible.
 
-**Day 5;** TODO
+**Day 3-5;** Debugging with both of the client and server continued over mutliple days but few amounts of progress happened. The biggest problems lied in how the code was structured and whether specific classes and function should be in the server or client.
+
+**Day 6;** Progress was finally made as it was possible for the client to get into the beginning of the main part of the code and as such we were also able to get into the main part of the server, still to many problems were still left. So a hasty decision was made to start over from scratch. It was found out that the main problem with all of the bugs was the structure in both the client and server.
+
+### Sprint 4; Finishing the game.
+
+**Day 1;** The group stared over with the code on server now slowly making an more robust and more easily accessible program in term of how it was structured. As the group had already decided what should be included in the server from the previous weeks, progress went slowly but stable.
+
+**Day 2;** The basic function of the server was created, two programs where able to connect to it, where as previous when one connected they could start the game solo. This was no longer possible as at least two where needed to start the game.
+
+**Day 3-4;** Work continued on the server slowly creating the basic functionalists and metodes needed on it to make the game playable. The lifting method and how the game should end was still missing.
+
+**Day 7;**  The final function and methods needed to complete the game was created, afterwards the group looked over the server program cleaning up the code and fixing minors details ti improve it. After these where fixed it was decided the game was done.
